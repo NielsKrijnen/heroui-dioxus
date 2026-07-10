@@ -1,0 +1,1 @@
+const BUDDHIST_ERA_START: i32 = -543;

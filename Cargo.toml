@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "packages/dioxus-aria",
+    "packages/heroui",
+    "packages/internationalized/date",
+    "packages/dioxux-types/shared"
+, "packages/dioxus-stately"]
+resolver = "2"
