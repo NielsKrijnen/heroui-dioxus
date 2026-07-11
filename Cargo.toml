@@ -4,5 +4,5 @@ members = [
     "packages/heroui",
     "packages/internationalized/date",
     "packages/dioxux-types/shared"
-, "packages/dioxus-stately"]
+, "packages/dioxus-stately", "packages/dioxus-aria-components"]
 resolver = "2"

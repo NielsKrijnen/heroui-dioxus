@@ -258,6 +258,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "dioxus-aria-components"
+version = "0.1.0"
+dependencies = [
+ "dioxus",
+]
+
+[[package]]
 name = "dioxus-asset-resolver"
 version = "0.7.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -747,6 +754,7 @@ name = "heroui"
 version = "0.1.0"
 dependencies = [
  "dioxus",
+ "dioxus-aria-components",
 ]
 
 [[package]]

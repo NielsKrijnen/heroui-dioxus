@@ -5,3 +5,4 @@ edition = "2024"
 
 [dependencies]
 dioxus = "0.7.9"
+dioxus-aria-components = { path = "../dioxus-aria-components" }

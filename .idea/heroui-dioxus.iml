@@ -9,6 +9,7 @@
       <sourceFolder url="file://$MODULE_DIR$/packages/heroui/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/packages/internationalized/date/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/packages/dioxus-aria-components/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/packages/heroui/target" />
       <excludeFolder url="file://$MODULE_DIR$/target" />
     </content>
